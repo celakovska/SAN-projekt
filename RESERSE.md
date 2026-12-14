@@ -11,7 +11,7 @@ hlavně co se týče faktorů, které ovlivňují Y, a zdůvodnění novosti (da
 
 | # | Studie | Data | Metody | Hlavní výsledek | Rozdíl oproti nám |
 |---|---|---|---|---|---|
-| [1] | Moravec, Gavurová, Rigelsky, Miovský (2026), *Acta Psychologica* | dotazník, dospělí v ČR, různé věkové skupiny | regresní modely podle věkových skupin (vyučující uvádí Poisson GLM) | s úzkostí a depresivními symptomy souvisí **čas** strávený na sítích, ne **frekvence** používání | jednotlivci, jeden průřez, jedna země × my: 22–24 zemí, panel 2017–2024, agregovaná data |
+| [1] | Moravec, Gavurová, Rigelsky, Miovský (2026), *Acta Psychologica* 270, 107985 | online dotazník, ČR, leden 2025, 16+ let, n = 2 867 (v hlavním SEM n = 1 758); úzkost GAD-7, deprese PHQ-9 | quasi-Poisson regrese, Kruskal-Wallis, strukturní model (SEM), HC3 robustní regrese, interakce s věkem | delší denní **čas** na sítích souvisí s vyšší úzkostí (β = 0,155, p < 0,001) i depresivními symptomy (β = 0,138, p < 0,001); **frekvence** používání ne. Slabší vztah u 65+, ale interakce s věkem není významná | jednotlivci, jeden průřez, jedna země × my: 22–24 zemí, panel 2017–2024, agregovaná data |
 | [2] | d'Hombres, Kovacic, Cabeza Martínez (2026), *SSM – Mental Health* | EU Loneliness Survey 2022, EU27, 16–35 let, n ≈ 6 300 | logit a OLS s fixními efekty zemí, SE shlukované podle zemí | víc než 2 h denně na sítích: osamělost +10 p. b., nervozita +9 p. b., deprese +5 p. b.; u deprese jen u žen (+8,8 p. b.); silnější u lidí s méně než 2 blízkými přáteli | jeden rok, jednotlivci, srovnání osob uvnitř zemí × my: vývoj v čase uvnitř zemí |
 | [3] | Grigorescu, Alistar, Lincaru (2025), *Systems* 13(8), 649 | Eurostat, 28 zemí, ukazatele používání internetu a digitálních dovedností | vícerozměrná a prostorová analýza | rizikové používání internetu souvisí s podílem mladých NEET | stejný typ dat (Eurostat ISOC), ale Y = NEET, ne duševní zdraví |
 | [4] | World Happiness Report 2026, kap. 8 (Ozkok, Rosborough, Malloy) | Gallup World Poll, globálně | regrese, role důvěry a sociálních vazeb | vztah internetu a pohody závisí na důvěře a sociálních vazbách | Y = spokojenost; my máme antidepresiva a počasí |
@@ -41,7 +41,7 @@ Metodické zdroje: [15] Bell & Jones (2015) – rozklad efektu uvnitř a mezi sk
 
 | Faktor | Studie na jednotlivcích [1, 2, 6, 9, 11] | Studie na úrovni zemí [5, 12, 13] | Náš výsledek |
 |---|---|---|---|
-| Používání sítí | malý kladný vztah k depresi a úzkosti [1, 2, 6]; rychlý internet zvýšil diagnózy u mladých v Itálii [18] | šíření internetu bez konzistentního vztahu [5] | uvnitř zemí žádný vztah: FE3 +0,7 % na +10 p. b. (CI −3,5; +5,1), ME3 −0,6 % (CI −1,8; +0,6), GEE AR(1) −0,1 %; bootstrap po zemích potvrzuje |
+| Používání sítí | malý kladný vztah k depresi a úzkosti [1, 2, 6] (β ≈ 0,14–0,16 [1]; ≤ 0,4 % rozptylu [6]); rychlý internet zvýšil diagnózy u mladých v Itálii [18] | šíření internetu bez konzistentního vztahu [5] | uvnitř zemí žádný vztah: FE3 +0,7 % na +10 p. b. (CI −3,5; +5,1), ME3 −0,6 % (CI −1,8; +0,6), GEE AR(1) −0,1 %; bootstrap po zemích potvrzuje |
 | Srovnání mezi zeměmi | – | – | země s více lidmi na sítích mají vyšší spotřebu (+14 % na +10 p. b.), ale nevýznamně (CI −3,8; +35) |
 | Mladí lidé | silnější vztah u mladých a u žen [2] | – | sítě 16–24 let: −1,7 % (n. s.) |
 | Zdravotní systém, postoje | – | silný vliv na úroveň antidepresiv [12] | 95 % rozptylu Y tvoří rozdíly mezi zeměmi (ICC 0,95); shluky zemí podle sítí, HDP a počasí se ve spotřebě neliší (p = 0,27) |
@@ -77,7 +77,7 @@ V nalezených pracích jsme stejnou kombinaci dat a metod nenašli:
 
 ## 5. Seznam literatury
 
-1. Moravec, V., Gavurová, B., Rigelsky, M., & Miovský, M. (2026). Time spent, not use frequency: Associations between social media use and anxiety and depressive symptoms across age groups in the Czech population. *Acta Psychologica*. https://www.sciencedirect.com/science/article/pii/S0001691826017877
+1. Moravec, V., Gavurová, B., Rigelsky, M., & Miovský, M. (2026). Time spent, not use frequency: Associations between social media use and anxiety and depressive symptoms across age groups in the Czech population. *Acta Psychologica*, 270, 107985. https://doi.org/10.1016/j.actpsy.2026.107985
 2. d'Hombres, B., Kovacic, M., & Cabeza Martínez, B. (2026). Social media use, loneliness and emotional distress among young people in Europe. *SSM – Mental Health*, 100621. https://doi.org/10.1016/j.ssmmh.2026.100621
 3. Grigorescu, A., Alistar, V., & Lincaru, C. (2025). Digital Skills, Ethics, and Integrity—The Impact of Risky Internet Use, a Multivariate and Spatial Approach to Understanding NEET Vulnerability. *Systems*, 13(8), 649. https://doi.org/10.3390/systems13080649
 4. Ozkok, Z., Rosborough, J., & Malloy, B. (2026). Internet use, social media, and wellbeing: the role of trust, social connections, and emotional bonds. In *World Happiness Report 2026*, kap. 8. https://files.worldhappiness.report/WHR26_Ch08.pdf
@@ -90,13 +90,9 @@ V nalezených pracích jsme stejnou kombinaci dat a metod nenašli:
 11. Keles, B., McCrae, N., & Grealish, A. (2020). A systematic review: the influence of social media on depression, anxiety and psychological distress in adolescents. *International Journal of Adolescence and Youth*, 25(1), 79–93. https://doi.org/10.1080/02673843.2019.1590851
 12. Lewer, D., O'Reilly, C., Mojtabai, R., & Evans-Lacko, S. (2015). Antidepressant use in 27 European countries: associations with sociodemographic, cultural and economic factors. *British Journal of Psychiatry*, 207(3), 221–226. https://doi.org/10.1192/bjp.bp.114.156786
 13. Martella, M., Minutiello, E., & Gianino, M. M. (2024). Patterns of antidepressant and anxiolytic use and spending in 14 European countries (2012–2021): a comprehensive time series analysis. *Health Services Insights*, 17. https://doi.org/10.1177/11786329241282526
-14. Taniguchi, K. a kol. (2022). Influence of external natural environment including sunshine exposure on public mental health: a systematic review. *Psychiatry International*, 3(1). https://doi.org/10.3390/psychiatryint3010008
+14. Taniguchi, K., Takano, M., Tobari, Y., Hayano, M., Nakajima, S., Mimura, M., Tsubota, K., & Noda, Y. (2022). Influence of external natural environment including sunshine exposure on public mental health: a systematic review. *Psychiatry International*, 3(1), 91–113. https://doi.org/10.3390/psychiatryint3010008
 15. Bell, A., & Jones, K. (2015). Explaining fixed effects: random effects modeling of time-series cross-sectional and panel data. *Political Science Research and Methods*, 3(1), 133–153. https://doi.org/10.1017/psrm.2014.7
 16. Robinson, W. S. (1950). Ecological correlations and the behavior of individuals. *American Sociological Review*, 15(3), 351–357.
 17. Peano, A., Calabrese, F., Pechlivanidis, K., Mimmo, R., Politano, G., Martella, M., & Gianino, M. M. (2025). International trends in antidepressant consumption: a 10-year comparative analysis (2010–2020). *Psychiatric Quarterly*. https://doi.org/10.1007/s11126-025-10122-0
 18. Donati, D., Durante, R., Sobbrio, F., & Zejcirovic, D. (2025). Lost in the net? Broadband internet and youth mental health. *Journal of Health Economics*, 103, 103017. https://doi.org/10.1016/j.jhealeco.2025.103017
 19. Voss, G., Paiva, A. F., & Delerue Matos, A. (2021). A study of the association between the stringency of Covid-19 government measures and depression in older adults across Europe and Israel. *International Journal of Environmental Research and Public Health*, 18(15), 8017. https://doi.org/10.3390/ijerph18158017
-
-**K ověření v plném textu před odevzdáním:** metody a konkrétní čísla studie [1]
-(stránka vydavatele nešla automaticky přečíst), ročník a stránky [1] a úplný seznam
-autorů [14].
