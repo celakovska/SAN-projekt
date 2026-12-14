@@ -333,7 +333,7 @@ L([("Liší se vliv sítí mezi zeměmi? ", "Náhodný sklon pro sítě model ne
    ("Diagnostika ME3: ", "rozptyl reziduí nezávisí na predikci (Breusch-Pagan p = 0,52), rezidua a náhodné "
     "sklony mají jen mírné odchylky od normality (Shapiro-Wilk p = 0,04 a 0,06), náhodné úrovně jsou normální (p = 0,58)."),
    ("Validace: ", "ME3 předpovídá budoucí roky nejlépe ze všech modelů (RMSE 0,072 oproti 0,083 u FE3); "
-    "bez sociálních sítí je předpověď dokonce o něco lepší (0,068).")])
+    "odebrání sociálních sítí předpověď prakticky nezmění (0,074).")])
 F("obr4_smisene_srovnani.png", "Obrázek 4: Efekt sítí ve smíšených modelech. Všechny modely s časem leží blízko nuly; "
   "kladný je jen model bez času (ME0) a nepřesný odhad mezi zeměmi.", width=13)
 
@@ -382,7 +382,7 @@ F("obr7_otazka_e.png", "Obrázek 7: Změna podílu mladých na sítích a změna
 # ================================================================== 6 diskuse
 H("6 Diskuse")
 H("6.1 Odpovědi na dílčí otázky", 2)
-L([("(a) ", "Data jsou úplná pro 24 zemí; Y je po logaritmizaci přibližně normální, odlehlé hodnoty jsou skutečné "
+L([("(a) ", "Data pokrývají 24 zemí (183 pozorování, chybí 9 kombinací země × rok); Y je po logaritmizaci přibližně normální, odlehlé hodnoty jsou skutečné "
     "rozdíly mezi zeměmi, změny metodiky jsou ošetřené pomocnými proměnnými."),
    ("(b) ", "183 pozorování z 24 zemí stačí k vyloučení silného vztahu, ale efektivně jde o ~23 nezávislých "
     "jednotek, takže slabé vztahy nelze přesně odhadnout."),

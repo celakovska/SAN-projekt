@@ -41,3 +41,13 @@ pip install -r requirements.txt
 
 Notebooky se spouští ze své složky. `data/01_priprava_dat.ipynb` a `data/01b_doplnkova_data.ipynb`
 vytvoří soubory v `data/processed/`, ze kterých čtou notebooky ve složce `models/` (každý samostatně).
+
+Pořadí spuštění:
+
+1. `data/01_priprava_dat.ipynb` – spojení dat, EDA → `analysis_ready.csv`
+2. `data/01b_doplnkova_data.ipynb` – Stringency Index, setkávání s přáteli
+3. `models/02_regrese_doplneno.ipynb` – regrese (část 2)
+4. `models/03_smisene_modely_doplneno.ipynb` – smíšené modely (část 3)
+5. `models/04_pca_shlukovani.ipynb` – PCA a shlukování (část 4)
+6. `report/build_report.py` – report (obrázky a čísla z výstupů notebooků; PDF přes LibreOffice)
+7. `prezentace/build_prezentace.py` – prezentace (obrázky z `report/obrazky`)
