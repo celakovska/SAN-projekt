@@ -16,6 +16,8 @@ hlavně co se týče faktorů, které ovlivňují Y, a zdůvodnění novosti (da
 | [3] | Peano a kol. (2025), *Psychiatric Quarterly* | OECD, 30 zemí, 2010–2020, spotřeba antidepresiv v DDD | víceúrovňový model s náhodnou úrovní a sklonem země | průměrný růst 1,7 DDD ročně, zrychluje se; trendy se mezi zeměmi liší | **stejná Y i podobná metoda** jako náš model ME3, ale bez sociálních sítí, počasí a covidu (viz novost) |
 | [4] | Donati, Durante, Sobbrio & Zejcirovic (2025), *Journal of Health Economics* | Itálie 2001–2013, nemocniční diagnózy | přirozený experiment: dostupnost rychlého internetu podle staré telefonní sítě | internet zvýšil počet diagnóz deprese, úzkosti a dalších poruch u mladých, ne u starších | **nejsilnější protipól** našeho nulového výsledku: kauzální efekt v Evropě, ale u mladých jednotlivců a v období nástupu internetu, ne pro celé populace 2017–2024 |
 | [5] | Voss, Paiva & Delerue Matos (2021), *IJERPH* | SHARE 2020, 27 zemí, lidé 65+, n = 31 819 | logistická regrese, Stringency Index (OxCGRT) za zemi | každý bod indexu zvyšuje šanci, že se člověk cítí smutnější než před pandemií, o 3 % (OR 1,03) | stejný index jako u nás; jejich efekt je krátkodobý a subjektivní, u nás se na spotřebě antidepresiv neprojevil |
+| [6] | Grigorescu, Alistar & Lincaru (2025), *Systems* 13(8), 649 – odkaz vyučujícího | Eurostat, 28 zemí, ukazatele používání internetu a digitálních dovedností | vícerozměrná a prostorová analýza | rizikové používání internetu souvisí s podílem mladých NEET (mimo vzdělání i práci) | stejný typ dat (Eurostat ISOC), ale Y = NEET, ne duševní zdraví |
+| [7] | Ozkok, Rosborough & Malloy (2026), *World Happiness Report 2026*, kap. 8 – odkaz vyučujícího | Gallup World Poll, globálně | regrese, role důvěry a sociálních vazeb | vztah internetu a pohody závisí na důvěře a sociálních vazbách | Y = spokojenost; my máme antidepresiva, počasí a vývoj v čase |
 
 ## 2. Srovnání výsledků: co ovlivňuje Y
 
@@ -38,7 +40,8 @@ tempo růstu spotřeby v jednotlivých zemích [3].
 1. **Data:** panel evropských zemí 2017–2024, který spojuje Eurostat (sociální sítě,
    setkávání s přáteli), OECD (antidepresiva), počasí, COVID Stringency Index a kontrolní
    proměnné. Studie [1, 2, 5] mají jednotlivce v jednom roce, [4] jednu zemi a období nástupu
-   internetu, [3] nemá sociální sítě.
+   internetu, [3] nemá sociální sítě. [6] používá stejná data Eurostatu o internetu,
+   ale bez vazby na duševní zdraví, [7] pracuje se spokojeností na globálních datech.
 2. **Metody:** fixní efekty a smíšené modely s vlastním trendem každé země, rozklad efektu
    na „mezi zeměmi“ a „uvnitř zemí“, GEE s AR(1), validace na budoucích letech,
    PCA počasí a shlukování zemí.
@@ -57,3 +60,5 @@ tempo růstu spotřeby v jednotlivých zemích [3].
 3. Peano, A., Calabrese, F., Pechlivanidis, K., Mimmo, R., Politano, G., Martella, M., & Gianino, M. M. (2025). International trends in antidepressant consumption: a 10-year comparative analysis (2010–2020). *Psychiatric Quarterly*. https://doi.org/10.1007/s11126-025-10122-0
 4. Donati, D., Durante, R., Sobbrio, F., & Zejcirovic, D. (2025). Lost in the net? Broadband internet and youth mental health. *Journal of Health Economics*, 103, 103017. https://doi.org/10.1016/j.jhealeco.2025.103017
 5. Voss, G., Paiva, A. F., & Delerue Matos, A. (2021). A study of the association between the stringency of Covid-19 government measures and depression in older adults across Europe and Israel. *International Journal of Environmental Research and Public Health*, 18(15), 8017. https://doi.org/10.3390/ijerph18158017
+6. Grigorescu, A., Alistar, V., & Lincaru, C. (2025). Digital Skills, Ethics, and Integrity—The Impact of Risky Internet Use, a Multivariate and Spatial Approach to Understanding NEET Vulnerability. *Systems*, 13(8), 649. https://doi.org/10.3390/systems13080649
+7. Ozkok, Z., Rosborough, J., & Malloy, B. (2026). Internet use, social media, and wellbeing: the role of trust, social connections, and emotional bonds. In *World Happiness Report 2026*, kap. 8. https://files.worldhappiness.report/WHR26_Ch08.pdf
