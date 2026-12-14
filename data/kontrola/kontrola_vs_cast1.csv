@@ -1,0 +1,12 @@
+promenna,spolecne_radky,jen_cast1,max_abs_rozdil,radky_rozdil_nad_0_5
+antidep,183,0,0.0,0
+social_all,183,0,0.0,0
+social_16_29,183,0,0.0,0
+psychiatrists,164,0,0.0,0
+gdp_rel,183,0,0.0,0
+temp_mean,183,0,0.0,0
+temp_winter,183,0,0.0,0
+temp_summer,183,0,0.0,0
+precip,183,0,0.0,0
+method_social,183,0,1.0,8
+method_psych,183,0,1.0,37
