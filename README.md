@@ -19,6 +19,8 @@ plan.pdf                          pracovní plán (15. 11. 2026)
 poznamky_vyucujiciho_team_I.pdf   zpětná vazba vyučujícího k plánu (18. 11. 2026)
 data/
   01_priprava_dat.ipynb           část 1 – načtení, spojení, EDA, outliery, předpoklady (2017–2024)
+  01_priprava_dat_2011_2024.ipynb stejné kontroly na rozšířeném panelu 2011–2024 (má nahradit
+                                  01_priprava_dat.ipynb po kontrole Veronikou)
   02_stazeni_dat.py               část 1b – stažení všech zdrojů přes API, panel země × rok (2011–2024)
   03_panel.py                     část 1b – odvozené proměnné, metodické zlomy, analytický vzorek,
                                   kontrola proti části 1
@@ -30,7 +32,8 @@ data/
                                   skriptu 02 (není v gitu)
   processed/                      část 1: dataset_2017_2024.csv, analysis_ready.csv
                                   část 1b: panel_rozsireny.csv, analysis_rozsireny.csv, jednotlivé zdroje
-  kontrola/                       pokrytí, zlomy v řadách, kontrola proti části 1
+  kontrola/                       pokrytí, zlomy v řadách, kontrola proti části 1,
+                                  příznaky odlehlých hodnot 2011–2024
 tests/test_offline.py             test stahovací pipeline na simulovaných datech (bez internetu)
 models/
   02_regrese.ipynb                část 2 – OLS, fixní efekty, výběr proměnných, CV
