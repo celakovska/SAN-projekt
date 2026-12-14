@@ -15,6 +15,7 @@ Analytický vzorek: EU27 + EFTA, 2017–2024, 183 řádků, 24 zemí.
 plan.pdf                          pracovní plán (15. 11. 2026)
 poznamky_vyucujiciho_team_I.pdf   zpětná vazba vyučujícího k plánu (18. 11. 2026)
 reserse.md                        rešerše a srovnání výsledků s existujícími studiemi
+report/                           finální report (SAN_tym_I_report.pdf / .docx, sestaví build_report.py)
 data/
   01_priprava_dat.ipynb           část 1 – načtení, spojení, EDA, outliery, předpoklady
   01b_doplnkova_data.ipynb        část 1b – COVID Stringency Index, setkávání s přáteli (otázka e)
