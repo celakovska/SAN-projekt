@@ -18,6 +18,9 @@ Datum stažení všech souborů: **26. 11. 2026**
 | `owid_era5_temperature_monthly.csv` | Copernicus ERA5, zpracováno Our World in Data | Average monthly surface temperature | Download → Full data (CSV) |
 | `owid_era5_precipitation_annual.csv` | Copernicus ERA5, zpracováno Our World in Data | Annual precipitation | Download → Full data (CSV) |
 | `europe_countries.geojson` | Natural Earth (public domain) | Admin 0 – Countries, 1:110m | oříznuto na Evropu, slouží jen k vykreslení map |
+| `oxcgrt_stringency_europe_2020_2022.csv` | Oxford COVID-19 Government Response Tracker (OxCGRT) | `OxCGRT_compact_national_v1.csv` – Stringency Index (`StringencyIndex_Average`), denní hodnoty 2020–2022 | staženo z https://github.com/OxCGRT/covid-policy-dataset (složka `data/`, 14. 12. 2026); celý soubor má 44 MB, uložen je jen výběr: řádky zemí EU27 + EFTA (`CountryCode`), sloupce `CountryName, CountryCode, Date, StringencyIndex_Average`, hodnoty beze změny |
+| `eurostat_friends_2015_2022.csv` | Eurostat (EU-SILC) | `ilc_scp09` – Frequency of getting together with family and relatives or friends | Sex: Total; ISCED: Total; Age: 16–24, 16–29, 16+; Unit: % osob; roky 2015 a 2022 (jiné roky nejsou); staženo přes Eurostat API a převedeno do tabulky země × rok (sloupce `<frekvence>_<frd/fam_rel>_<věk>`) |
+| `eurostat_social_networks_2015.csv` | Eurostat | `isoc_ci_ac_i`, `I_IUSNET` – stejný ukazatel jako `eurostat_social_networks_2017_2025.csv` | rok 2015 (pro srovnání změn s daty o setkávání s přáteli); All individuals, 16–24, 16–29; % jednotlivců; staženo přes Eurostat API (hodnoty za 2017–2024 se s daty části 1 shodují) |
 
 ## Odkazy
 
@@ -37,11 +40,13 @@ Datum stažení všech souborů: **26. 11. 2026**
 - **Sluneční svit** z plánu není použit – není dostupný jako hotová agregace po státech.
 - **Období:** staženo 2017–2025, analyzováno **2017–2024** (rok 2025 má neúplná a předběžná data).
 
-## Soubory v `processed/` (vytváří notebook)
+## Soubory v `processed/` (vytváří notebooky)
 
 | Soubor | Obsah |
 |---|---|
 | `dataset_2017_2024.csv` | všechny zdroje spojené do tabulky země × rok; všechny evropské země, 2017–2024 (320 řádků), včetně příznaků odlehlých hodnot a zlomů |
 | `analysis_ready.csv` | analytický vzorek pro modely: EU27 + EFTA, 2017–2024, řádky s vyplněným Y (antidepresiva) i X (sociální sítě) – 183 řádků, 24 zemí, 27 sloupců |
+| `analysis_ready_stringency.csv` | totéž + `stringency` (roční průměr Stringency Indexu, mimo 2020–2022 = 0); vytváří `01b_doplnkova_data.ipynb` |
+| `friends_2015_2022.csv` | setkávání s přáteli (% lidí, kteří se s přáteli vídají aspoň týdně: 16–24, 16–29, 16+) a podíl lidí na sociálních sítích, země × roky 2015 a 2022; vytváří `01b_doplnkova_data.ipynb` |
 
 Popis jednotlivých proměnných je ve slovníku proměnných v sekci 7 notebooku `01_priprava_dat.ipynb`.

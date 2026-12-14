@@ -16,10 +16,12 @@ plan.pdf                          pracovní plán (15. 11. 2026)
 poznamky_vyucujiciho_team_I.pdf   zpětná vazba vyučujícího k plánu (18. 11. 2026)
 data/
   01_priprava_dat.ipynb           část 1 – načtení, spojení, EDA, outliery, předpoklady
+  01b_doplnkova_data.ipynb        část 1b – COVID Stringency Index, setkávání s přáteli (otázka e)
   SOURCES.md                      zdroje dat a nastavení stažení
   Shrnutí_část1_Veronika.docx     shrnutí a doporučení z části 1
   raw/                            stažená data (ručně se neupravují)
-  processed/                      dataset_2017_2024.csv, analysis_ready.csv
+  processed/                      dataset_2017_2024.csv, analysis_ready.csv,
+                                  analysis_ready_stringency.csv, friends_2015_2022.csv
 models/
   02_regrese.ipynb                část 2 – OLS, fixní efekty, výběr proměnných, CV
   03_smisene_modely.ipynb         část 3 – smíšené modely (náhodná úroveň a sklon)
@@ -32,5 +34,5 @@ models/
 pip install -r requirements.txt
 ```
 
-Notebooky se spouští ze své složky. `data/01_priprava_dat.ipynb` vytvoří soubory
-v `data/processed/`, ze kterých čtou notebooky ve složce `models/` (každý samostatně).
+Notebooky se spouští ze své složky. `data/01_priprava_dat.ipynb` a `data/01b_doplnkova_data.ipynb`
+vytvoří soubory v `data/processed/`, ze kterých čtou notebooky ve složce `models/` (každý samostatně).
