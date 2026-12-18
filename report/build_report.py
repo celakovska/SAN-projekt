@@ -1,6 +1,6 @@
 """Sestaví finální report (Word + PDF).
 
-Čísla v textu jsou převzatá z výstupů notebooků (data/01_priprava_dat, data/01b_doplnkova_data,
+Čísla v textu jsou převzatá z výstupů notebooků (data/01_priprava_dat,
 models/02_regrese_doplneno, models/03_smisene_modely_doplneno, models/04_pca_shlukovani).
 Obrázky se vytahují přímo z uložených výstupů notebooků, takže po jejich přepočtu
 stačí skript spustit znovu.
@@ -440,7 +440,7 @@ for i, ref in enumerate(refs, 1):
         r.font.size = Pt(9.5)
 
 H("Příloha: reprodukovatelnost")
-P("Kód a data jsou v repozitáři projektu. Postup: data/01_priprava_dat.ipynb → data/01b_doplnkova_data.ipynb → "
+P("Kód a data jsou v repozitáři projektu. Postup: data/01_priprava_dat.ipynb → "
   "models/02_regrese_doplneno.ipynb → models/03_smisene_modely_doplneno.ipynb → models/04_pca_shlukovani.ipynb; "
   "report sestaví report/build_report.py. Náhodné procesy (bootstrap, k-means) mají pevný seed.")
 

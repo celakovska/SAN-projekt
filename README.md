@@ -18,8 +18,7 @@ reserse.md                        rešerše a srovnání výsledků s existujíc
 report/                           finální report (SAN_tym_I_report.pdf / .docx, sestaví build_report.py)
 prezentace/                       prezentace (SAN_tym_I_prezentace.pptx / .pdf, sestaví build_prezentace.py)
 data/
-  01_priprava_dat.ipynb           část 1 – načtení, spojení, EDA, outliery, předpoklady
-  01b_doplnkova_data.ipynb        část 1b – COVID Stringency Index, setkávání s přáteli (otázka e)
+  01_priprava_dat.ipynb           část 1 – načtení, spojení, EDA, outliery, předpoklady, doplňková data (stringency, přátelé)
   SOURCES.md                      zdroje dat a nastavení stažení
   Shrnutí_část1_Veronika.docx     shrnutí a doporučení z části 1
   raw/                            stažená data (ručně se neupravují)
@@ -38,15 +37,13 @@ models/
 pip install -r requirements.txt
 ```
 
-Notebooky se spouští ze své složky. `data/01_priprava_dat.ipynb` a `data/01b_doplnkova_data.ipynb`
-vytvoří soubory v `data/processed/`, ze kterých čtou notebooky ve složce `models/` (každý samostatně).
+Notebooky se spouští ze své složky. `data/01_priprava_dat.ipynb` vytvoří soubory v `data/processed/`, ze kterých čtou notebooky ve složce `models/` (každý samostatně).
 
 Pořadí spuštění:
 
-1. `data/01_priprava_dat.ipynb` – spojení dat, EDA → `analysis_ready.csv`
-2. `data/01b_doplnkova_data.ipynb` – Stringency Index, setkávání s přáteli
-3. `models/02_regrese_doplneno.ipynb` – regrese (část 2)
-4. `models/03_smisene_modely_doplneno.ipynb` – smíšené modely (část 3)
-5. `models/04_pca_shlukovani.ipynb` – PCA a shlukování (část 4)
-6. `report/build_report.py` – report (obrázky a čísla z výstupů notebooků; PDF přes LibreOffice)
-7. `prezentace/build_prezentace.py` – prezentace (obrázky z `report/obrazky`)
+1. `data/01_priprava_dat.ipynb` – spojení dat, EDA → `analysis_ready.csv`; sekce 8 doplňuje Stringency Index a setkávání s přáteli
+2. `models/02_regrese_doplneno.ipynb` – regrese (část 2)
+3. `models/03_smisene_modely_doplneno.ipynb` – smíšené modely (část 3)
+4. `models/04_pca_shlukovani.ipynb` – PCA a shlukování (část 4)
+5. `report/build_report.py` – report (obrázky a čísla z výstupů notebooků; PDF přes LibreOffice)
+6. `prezentace/build_prezentace.py` – prezentace (obrázky z `report/obrazky`)

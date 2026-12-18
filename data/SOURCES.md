@@ -46,7 +46,7 @@ Datum stažení všech souborů: **26. 11. 2026**
 |---|---|
 | `dataset_2017_2024.csv` | všechny zdroje spojené do tabulky země × rok; všechny evropské země, 2017–2024 (320 řádků), včetně příznaků odlehlých hodnot a zlomů |
 | `analysis_ready.csv` | analytický vzorek pro modely: EU27 + EFTA, 2017–2024, řádky s vyplněným Y (antidepresiva) i X (sociální sítě) – 183 řádků, 24 zemí, 27 sloupců |
-| `analysis_ready_stringency.csv` | totéž + `stringency` (roční průměr Stringency Indexu, mimo 2020–2022 = 0); vytváří `01b_doplnkova_data.ipynb` |
-| `friends_2015_2022.csv` | setkávání s přáteli (% lidí, kteří se s přáteli vídají aspoň týdně: 16–24, 16–29, 16+) a podíl lidí na sociálních sítích, země × roky 2015 a 2022; vytváří `01b_doplnkova_data.ipynb` |
+| `analysis_ready_stringency.csv` | totéž + `stringency` (roční průměr Stringency Indexu, mimo 2020–2022 = 0); vytváří `01_priprava_dat.ipynb`, sekce 8 |
+| `friends_2015_2022.csv` | setkávání s přáteli (% lidí, kteří se s přáteli vídají aspoň týdně: 16–24, 16–29, 16+) a podíl lidí na sociálních sítích, země × roky 2015 a 2022; vytváří `01_priprava_dat.ipynb`, sekce 8 |
 
 Popis jednotlivých proměnných je ve slovníku proměnných v sekci 7 notebooku `01_priprava_dat.ipynb`.
