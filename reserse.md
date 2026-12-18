@@ -4,7 +4,7 @@ Odpověď na poznámku vyučujícího: srovnání našeho finálního modelu s e
 hlavně co se týče faktorů, které ovlivňují Y, a zdůvodnění novosti (dataset × metody).
 
 Čísla z naší analýzy pocházejí z notebooků `models/02_regrese.ipynb`,
-`models/03_smisene_modely_doplneno.ipynb` a `models/04_pca_shlukovani.ipynb`
+`models/03_smisene_modely.ipynb` a `models/04_pca_shlukovani.ipynb`
 (EU27 + EFTA, 2017–2024, Y = log spotřeby antidepresiv, X = podíl lidí na sociálních sítích).
 
 ## 1. Studie

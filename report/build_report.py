@@ -1,7 +1,7 @@
 """Sestaví finální report (Word + PDF).
 
 Čísla v textu jsou převzatá z výstupů notebooků (data/01_priprava_dat,
-models/02_regrese, models/03_smisene_modely_doplneno, models/04_pca_shlukovani).
+models/02_regrese, models/03_smisene_modely, models/04_pca_shlukovani).
 Obrázky se vytahují přímo z uložených výstupů notebooků, takže po jejich přepočtu
 stačí skript spustit znovu.
 
@@ -28,8 +28,8 @@ IMG.mkdir(exist_ok=True)
 FIGS = {
     "obr1_vyvoj_v_case.png": ("data/01_priprava_dat.ipynb", 37, 0),
     "obr2_regrese_srovnani.png": ("models/02_regrese.ipynb", 39, 0),
-    "obr3_tempo_rustu_zemi.png": ("models/03_smisene_modely_doplneno.ipynb", 14, 0),
-    "obr4_smisene_srovnani.png": ("models/03_smisene_modely_doplneno.ipynb", 40, 0),
+    "obr3_tempo_rustu_zemi.png": ("models/03_smisene_modely.ipynb", 13, 0),
+    "obr4_smisene_srovnani.png": ("models/03_smisene_modely.ipynb", 39, 0),
     "obr5_pca_pocasi.png": ("models/04_pca_shlukovani.ipynb", 4, 0),
     "obr6_shluky.png": ("models/04_pca_shlukovani.ipynb", 19, 0),
     "obr7_otazka_e.png": ("models/02_regrese.ipynb", 43, 0),
@@ -313,7 +313,7 @@ F("obr3_tempo_rustu_zemi.png", "Obrázek 3: Tempo růstu spotřeby antidepresiv 
   "Země s nízkou výchozí spotřebou rostou nejrychleji; Česko roste přibližně průměrně.")
 T(["Model", "Efekt +10 p. b. sítí", "95% CI", "p"],
   [["ME3 náhodná úroveň + sklon trendu (hlavní)", "−0,6 %", "−1,8; +0,6", "0,354"],
-   ["ME3, bootstrap po zemích", "–", "−2,1; +1,1", "–"],
+   ["ME3, bootstrap po zemích", "–", "−2,2; +0,9", "–"],
    ["uvnitř zemí (within)", "−0,6 %", "−1,9; +0,6", "0,304"],
    ["mezi zeměmi (between)", "+14,0 %", "−3,8; +35,1", "0,130"],
    ["ME3 + Stringency Index", "−0,6 %", "−1,8; +0,7", "0,380"],
@@ -332,8 +332,8 @@ L([("Liší se vliv sítí mezi zeměmi? ", "Náhodný sklon pro sítě model ne
     "náhodným sklonem, nebo korelační strukturou."),
    ("Diagnostika ME3: ", "rozptyl reziduí nezávisí na predikci (Breusch-Pagan p = 0,52), rezidua a náhodné "
     "sklony mají jen mírné odchylky od normality (Shapiro-Wilk p = 0,04 a 0,06), náhodné úrovně jsou normální (p = 0,58)."),
-   ("Validace: ", "ME3 předpovídá budoucí roky nejlépe ze všech modelů (RMSE 0,072 oproti 0,083 u FE3); "
-    "odebrání sociálních sítí předpověď prakticky nezmění (0,074).")])
+   ("Validace: ", "ME3 předpovídá budoucí roky nejlépe ze všech modelů (RMSE 0,0722 oproti 0,0828 u FE3); "
+    "odebrání sociálních sítí předpověď prakticky nezmění (0,0735).")])
 F("obr4_smisene_srovnani.png", "Obrázek 4: Efekt sítí ve smíšených modelech. Všechny modely s časem leží blízko nuly; "
   "kladný je jen model bez času (ME0) a nepřesný odhad mezi zeměmi.", width=13)
 
@@ -441,7 +441,7 @@ for i, ref in enumerate(refs, 1):
 
 H("Příloha: reprodukovatelnost")
 P("Kód a data jsou v repozitáři projektu. Postup: data/01_priprava_dat.ipynb → "
-  "models/02_regrese.ipynb → models/03_smisene_modely_doplneno.ipynb → models/04_pca_shlukovani.ipynb; "
+  "models/02_regrese.ipynb → models/03_smisene_modely.ipynb → models/04_pca_shlukovani.ipynb; "
   "report sestaví report/build_report.py. Náhodné procesy (bootstrap, k-means) mají pevný seed.")
 
 out = HERE / "SAN_tym_I_report.docx"

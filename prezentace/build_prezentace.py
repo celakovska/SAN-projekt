@@ -158,10 +158,10 @@ slide("Uvnitř zemí sítě spotřebu nemění: −0,6 % na +10 p. b.",
       "korelací, kterou vyučující doporučil pro časovou závislost, dává −0,1 %. Odebrání sítí předpověď budoucích "
       "let prakticky nezmění.",
       ["• ME3: −0,6 % (CI −1,8; +0,6), LRT p = 0,34",
-       "• Bootstrap po zemích: −2,1 % až +1,1 %",
+       "• Bootstrap po zemích: −2,2 % až +0,9 %",
        "• Mezi zeměmi +14 % (n. s.), uvnitř zemí −0,6 %",
        "• GEE AR(1): −0,1 % (CI −1,7; +1,4)",
-       "• Predikce budoucích let: RMSE 0,072, bez sítí 0,074"],
+       "• Predikce budoucích let: RMSE 0,0722, bez sítí 0,0735"],
       img="obr4_smisene_srovnani.png", text_w=Cm(12.5))
 
 slide("Covid ani přísnost opatření růst spotřeby nevysvětlují",
