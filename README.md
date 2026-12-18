@@ -25,7 +25,7 @@ data/
   processed/                      dataset_2017_2024.csv, analysis_ready.csv,
                                   analysis_ready_stringency.csv, friends_2015_2022.csv
 models/
-  02_regrese_doplneno.ipynb       část 2 – OLS, fixní efekty, výběr proměnných, CV, stringency, Ridge, otázka e
+  02_regrese.ipynb                část 2 – OLS, fixní efekty, výběr proměnných, CV, stringency, Ridge, otázka e
   03_smisene_modely.ipynb         část 3 – smíšené modely (náhodná úroveň a sklon)
   03_smisene_modely_doplneno.ipynb  část 3 doplněná (kopie 03 + stringency v ME3, GEE AR(1)) – k revizi, nahradí 03_smisene_modely
   04_pca_shlukovani.ipynb         část 4 – PCA počasí, shlukování zemí
@@ -42,7 +42,7 @@ Notebooky se spouští ze své složky. `data/01_priprava_dat.ipynb` vytvoří s
 Pořadí spuštění:
 
 1. `data/01_priprava_dat.ipynb` – spojení dat, EDA → `analysis_ready.csv`; sekce 8 doplňuje Stringency Index a setkávání s přáteli
-2. `models/02_regrese_doplneno.ipynb` – regrese (část 2)
+2. `models/02_regrese.ipynb` – regrese (část 2)
 3. `models/03_smisene_modely_doplneno.ipynb` – smíšené modely (část 3)
 4. `models/04_pca_shlukovani.ipynb` – PCA a shlukování (část 4)
 5. `report/build_report.py` – report (obrázky a čísla z výstupů notebooků; PDF přes LibreOffice)

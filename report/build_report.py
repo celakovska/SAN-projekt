@@ -1,7 +1,7 @@
 """Sestaví finální report (Word + PDF).
 
 Čísla v textu jsou převzatá z výstupů notebooků (data/01_priprava_dat,
-models/02_regrese_doplneno, models/03_smisene_modely_doplneno, models/04_pca_shlukovani).
+models/02_regrese, models/03_smisene_modely_doplneno, models/04_pca_shlukovani).
 Obrázky se vytahují přímo z uložených výstupů notebooků, takže po jejich přepočtu
 stačí skript spustit znovu.
 
@@ -27,12 +27,12 @@ IMG.mkdir(exist_ok=True)
 # (notebook, index buňky, index výstupu) -> soubor
 FIGS = {
     "obr1_vyvoj_v_case.png": ("data/01_priprava_dat.ipynb", 37, 0),
-    "obr2_regrese_srovnani.png": ("models/02_regrese_doplneno.ipynb", 40, 0),
+    "obr2_regrese_srovnani.png": ("models/02_regrese.ipynb", 39, 0),
     "obr3_tempo_rustu_zemi.png": ("models/03_smisene_modely_doplneno.ipynb", 14, 0),
     "obr4_smisene_srovnani.png": ("models/03_smisene_modely_doplneno.ipynb", 40, 0),
     "obr5_pca_pocasi.png": ("models/04_pca_shlukovani.ipynb", 4, 0),
     "obr6_shluky.png": ("models/04_pca_shlukovani.ipynb", 19, 0),
-    "obr7_otazka_e.png": ("models/02_regrese_doplneno.ipynb", 44, 0),
+    "obr7_otazka_e.png": ("models/02_regrese.ipynb", 43, 0),
 }
 for name, (nb, cell, out) in FIGS.items():
     outputs = json.loads((ROOT / nb).read_text(encoding="utf-8"))["cells"][cell]["outputs"]
@@ -441,7 +441,7 @@ for i, ref in enumerate(refs, 1):
 
 H("Příloha: reprodukovatelnost")
 P("Kód a data jsou v repozitáři projektu. Postup: data/01_priprava_dat.ipynb → "
-  "models/02_regrese_doplneno.ipynb → models/03_smisene_modely_doplneno.ipynb → models/04_pca_shlukovani.ipynb; "
+  "models/02_regrese.ipynb → models/03_smisene_modely_doplneno.ipynb → models/04_pca_shlukovani.ipynb; "
   "report sestaví report/build_report.py. Náhodné procesy (bootstrap, k-means) mají pevný seed.")
 
 out = HERE / "SAN_tym_I_report.docx"
