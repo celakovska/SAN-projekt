@@ -26,8 +26,7 @@ data/
   processed/                      dataset_2017_2024.csv, analysis_ready.csv,
                                   analysis_ready_stringency.csv, friends_2015_2022.csv
 models/
-  02_regrese.ipynb                část 2 – OLS, fixní efekty, výběr proměnných, CV
-  02_regrese_doplneno.ipynb       část 2 doplněná (kopie 02_regrese + stringency, Ridge, otázka e) – k revizi, nahradí 02_regrese
+  02_regrese_doplneno.ipynb       část 2 – OLS, fixní efekty, výběr proměnných, CV, stringency, Ridge, otázka e
   03_smisene_modely.ipynb         část 3 – smíšené modely (náhodná úroveň a sklon)
   03_smisene_modely_doplneno.ipynb  část 3 doplněná (kopie 03 + stringency v ME3, GEE AR(1)) – k revizi, nahradí 03_smisene_modely
   04_pca_shlukovani.ipynb         část 4 – PCA počasí, shlukování zemí
